@@ -1,0 +1,11 @@
+# Python
+*.pyc
+.venv
+
+# App
+.cache-*
+*.env
+.playlist-mixer
+
+# MacOS
+.DS_Store
